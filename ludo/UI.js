@@ -46,14 +46,14 @@ export class UI {
         
         const player = PLAYERS[index];
 
-        // Display player ID
+    
         document.querySelector('.active-player span').innerText = player;
 
         const activePlayerBase = document.querySelector('.player-base.highlight');
         if(activePlayerBase) {
             activePlayerBase.classList.remove('highlight');
         }
-        // highlight
+       
         document.querySelector(`[player-id="${player}"].player-base`).classList.add('highlight')
     }
 
@@ -87,13 +87,3 @@ export class UI {
         document.querySelector('.dice-value').innerText = value;
     }
 }
-
-// UI.setPiecePosition('P1', 0, 0);
-// UI.setTurn(0);
-// UI.setTurn(1);
-
-// UI.disableDice();
-// UI.enableDice();
-// UI.highlightPieces('P1', [0]);
-// UI.unhighlightPieces();
-// UI.setDiceValue(5);

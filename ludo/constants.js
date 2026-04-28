@@ -52,7 +52,7 @@ export const COORDINATES_MAP = {
     50: [7, 14],
     51: [6, 14],
 
-    // HOME ENTRANCE
+    
 
     // P1
     100: [7, 13],
